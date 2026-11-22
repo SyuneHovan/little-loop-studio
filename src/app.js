@@ -58,7 +58,8 @@
   };
 
   /* ---------------- pattern parser ---------------- */
-  const ROUND_RX = /^\s*(R(?:nd|ound)?|Row)\s*(\d+)\s*(?:[-–—]\s*(\d+))?\s*[:.)]\s*(.*)$/i;
+  // R1: ... / Row 3-12: ... / Row 1 (P): ... (an optional label in brackets, e.g. a color, before the colon)
+  const ROUND_RX = /^\s*(R(?:nd|ound)?|Row)\s*(\d+)\s*(?:[-–—]\s*(\d+))?\s*(?:\(([^)]*)\))?\s*[:.)]\s*(.*)$/i;
   function parsePattern(text) {
     const parts = [];
     let cur = null;
@@ -67,8 +68,15 @@
       cur = { name: name.replace(/\((?:make|x)\s*\d+\)/i, '').trim() || 'Part', count: m ? +m[1] : 1, items: [] };
       parts.push(cur);
     };
+    let code = null; // lines inside ``` fences (charts) are kept as-is
     String(text || '').split(/\r?\n/).forEach(raw => {
       const line = raw.trim();
+      if (line.startsWith('```')) {
+        if (code) { if (!cur) newPart('Pattern'); cur.items.push({ type: 'code', text: code.join('\n') }); code = null; }
+        else code = [];
+        return;
+      }
+      if (code) { code.push(raw.replace(/\s+$/, '')); return; }
       if (!line) return;
       const h = line.match(/^#{1,4}\s*(.+)$/);
       if (h) return newPart(h[1]);
@@ -78,7 +86,7 @@
       if (m) {
         const isRow = /^row/i.test(m[1]);
         const from = +m[2], to = m[3] ? Math.max(+m[3], from) : from;
-        let body = m[4].trim(), count = null;
+        let body = (m[4] ? `(${m[4].trim()}) ` : '') + m[5].trim(), count = null;
         const cm = body.match(/\((\d+)\)\s*$/);
         if (cm) { count = +cm[1]; body = body.slice(0, cm.index).trim(); }
         for (let n = from; n <= Math.min(to, from + 200); n++) {
@@ -662,6 +670,7 @@
                   <div class="fold-body"><div class="fold-inner">
                     <ol class="rounds">${p.items.map(it => it.type === 'round'
                       ? `<li class="round" data-key="${esc(it.key)}"><label class="check"><input type="checkbox" data-round="${esc(it.key)}" data-part="${pi}"><span class="box">${I.check}</span><span class="rlabel">${esc(it.label)}</span><span class="txt">${esc(it.text)}</span>${it.count != null ? `<span class="rcount" aria-label="${it.count} stitches">(${it.count})</span>` : ''}</label></li>`
+                      : it.type === 'code' ? `<li class="pcode"><pre>${esc(it.text)}</pre></li>`
                       : `<li class="pnote">${esc(it.text)}</li>`).join('')}</ol>
                   </div></div>
                 </details>`;

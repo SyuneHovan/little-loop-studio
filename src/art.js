@@ -130,6 +130,40 @@ const Art = (() => {
         ${eyes(166, 40)}${cheeks(190, 70)}
         ${a.leafHat ? `<path d="M200 90 q-4 -24 8 -34" stroke="#6B4A2E" stroke-width="6" fill="none" stroke-linecap="round"/>${leaf(214, 70, 60, '#5E8A5A')}` : ''}`;
     },
+    moth(a) {
+      const p = a.body, g = a.green, c = a.cream, r = a.rust, t = a.tan;
+      const wing = (sx) => {
+        const X = x => 200 + (x - 200) * sx;
+        const fw = `M${X(190)} 170 L${X(62)} 96 Q${X(54)} 156 ${X(90)} 218 L${X(190)} 206Z`;
+        const hw = `M${X(190)} 208 Q${X(118)} 210 ${X(98)} 262 Q${X(104)} 306 ${X(146)} 304 Q${X(184)} 292 ${X(194)} 240Z`;
+        return `
+          ${knit(P(hw), p)}
+          <path d="M${X(190)} 210 Q${X(160)} 214 ${X(150)} 228 L${X(176)} 244 Q${X(188)} 236 ${X(194)} 240Z" fill="${c}"/>
+          <path d="M${X(150)} 230 L${X(176)} 246" stroke="${g}" stroke-width="7"/>
+          <path d="${hw}" fill="none" stroke="${shade(p, -24)}" stroke-width="4"/>
+          <circle cx="${X(140)}" cy="270" r="11" fill="${r}"/><circle cx="${X(140)}" cy="270" r="6" fill="${c}"/>
+          ${knit(P(fw), p)}
+          <path d="M${X(84)} 112 Q${X(76)} 160 ${X(102)} 206" stroke="${g}" stroke-width="13" fill="none"/>
+          <path d="M${X(96)} 118 Q${X(90)} 160 ${X(114)} 204" stroke="${g}" stroke-width="7" fill="none" stroke-dasharray="4 4"/>
+          <path d="M${X(112)} 124 Q${X(106)} 162 ${X(128)} 204" stroke="${c}" stroke-width="5" fill="none" stroke-dasharray="1 7" stroke-linecap="round"/>
+          <path d="${fw}" fill="none" stroke="${shade(p, -24)}" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="${X(148)}" cy="166" r="11" fill="${r}"/><circle cx="${X(148)}" cy="166" r="6" fill="${c}"/>`;
+      };
+      return `
+        <circle cx="200" cy="42" r="18" fill="none" stroke="#A88A5A" stroke-width="5"/>
+        <path d="M200 60 V128" stroke="#A88A5A" stroke-width="4" stroke-dasharray="6 3"/>
+        ${wing(1)}${wing(-1)}
+        ${knit(P('M186 176 Q200 168 214 176 L210 284 Q200 300 190 284Z'), p)}
+        <path d="M187 196 h26 M188 222 h24 M189 246 h22" stroke="${g}" stroke-width="8"/>
+        <path d="M188 210 h24 M189 236 h22" stroke="${c}" stroke-width="5"/>
+        <ellipse cx="200" cy="168" rx="17" ry="9" fill="${c}"/>
+        <path d="M194 136 Q180 110 162 88 M206 136 Q220 110 238 88" stroke="${t}" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <circle cx="185" cy="118" r="6" fill="#B98955"/><circle cx="178" cy="108" r="6" fill="#B98955"/>
+        <circle cx="215" cy="118" r="6" fill="#B98955"/><circle cx="222" cy="108" r="6" fill="#B98955"/>
+        ${knit(C(200, 148, 18), p)}
+        <path d="M190 140 Q200 132 210 140 M192 148 Q200 140 208 148" stroke="${g}" stroke-width="3" fill="none"/>
+        <path d="M194 152 L200 146 L206 152" stroke="${r}" stroke-width="2.5" fill="none"/>`;
+    },
     vest(a) {
       const b = a.body, lite = shade(b, 14), deep = shade(b, -10), band = shade(b, -16), dot = shade(b, 36);
       const dots = (d, w) => `<path d="${d}" stroke="${band}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" stroke="${dot}" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-dasharray="1 6" opacity=".75"/>`;

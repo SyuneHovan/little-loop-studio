@@ -54,6 +54,142 @@ const ABBR = {
 
 const SAMPLE_TOYS = [
   {
+    id: 'purple-moth-bag-charm',
+    name: 'Purple Moth Bag Charm',
+    date: '2026-11-22',
+    types: ['moth'],
+    categories: ['small', 'animals'],
+    difficulty: 'medium',
+    sizeCm: 10,
+    size: 'about 10 cm (4 in) wingspan',
+    hook: '2 mm',
+    yarn: 'Fingering',
+    time: '3–4 hours',
+    colors: [
+      { name: 'Purple', hex: '#7F6A9E' }, { name: 'Sage green', hex: '#8DA47A' }, { name: 'Cream', hex: '#F1E9D8' },
+      { name: 'Rust', hex: '#B5622E' }, { name: 'Tan', hex: '#C9A27A' },
+    ],
+    tags: ['moth', 'bag charm', 'keychain', 'tapestry crochet', 'wings', 'beads', 'gift'],
+    blurb: 'A little purple moth to clip on your bag or keys, with colorwork forewings, striped hindwings, tiny eyespots, a striped body and beaded antennae.',
+    art: { kind: 'moth', body: '#7F6A9E', green: '#8DA47A', cream: '#F1E9D8', rust: '#B5622E', tan: '#C9A27A' },
+    photoViews: [0, 2],
+    abbr: [
+      ['sc', 'single crochet'], ['inc', '2 sc in one stitch'], ['dec', 'invisible decrease'], ['MR', 'magic ring'],
+      ['sl st', 'slip stitch'], ['ch', 'chain'], ['R', 'round'],
+      ['P', 'purple'], ['G', 'sage green'], ['C', 'cream'], ['R (color)', 'rust'], ['( )', 'stitch count at the end of the row or round'],
+    ],
+    materials: [
+      'Fingering cotton in purple (P), about 25 m',
+      'Fingering cotton in sage green (G), about 8 m',
+      'Fingering cotton in cream (C), about 6 m',
+      'Fingering cotton in rust (R), about 2 m',
+      'Fingering cotton in tan, about 3 m (antennae)',
+      '2 mm crochet hook',
+      'A little stuffing',
+      '4 wooden beads, 6–8 mm, with a hole of at least 3 mm',
+      'Lobster clasp with key ring',
+      'About 5 cm of small chain and 2 jump rings',
+      'Small pliers and a tapestry needle',
+      'Optional: fabric stiffener or spray starch for the wings',
+    ],
+    pattern: `## Forewing (make 2)
+Purple. Worked flat in rows from the body edge out to the tip. Ch 1 and turn at the start of every row (it does not count as a stitch).
+All increases are on the same side (the slanted edge). The other side stays straight. That straight edge is the top of the wing.
+From Row 9 on, carry the unused color inside your stitches (tapestry crochet). See Tricky parts.
+Row 1 (P): ch 5, sc in 2nd ch from hook and across (4)
+Row 2: inc, sc 3 (5)
+Row 3: sc 4, inc (6)
+Row 4: inc, sc 5 (7)
+Row 5: sc 6, inc (8)
+Row 6: inc, sc 7 (9)
+Row 7: sc across (9)
+Row 8: inc, sc 8 (10)
+Row 9 (dots): sc 1 P, [sc 1 C, sc 1 P] x4, sc 1 P (10)
+Row 10 (P): inc, sc 9 (11)
+Row 11 (green band): sc 1 P, sc 9 G, sc 1 P (11)
+Row 12 (fringe): sc 1 P, [sc 1 G, sc 1 P] x5 (11)
+Row 13 (fringe): same as Row 12. The green stitches sit right on top of the green ones below, making short stripes. (11)
+Row 14 (P): sc across. Cut the green and cream. (11)
+Border (P): do not turn. Ch 2 (this makes the pointed tip). Sc evenly down the straight edge (about 1 sc per row). Work 3 sc in the corner, sc across the base, and 3 sc in the next corner. Sc up the slanted edge, then sc across the top of Row 14 back to the tip. Sl st into the first ch. Fasten off and leave a long tail for sewing.
+Make the second wing the same way, then turn it over. It becomes the mirror wing. Tapestry crochet looks almost the same on both sides.
+Color chart for the top rows (P = purple, G = green, C = cream):
+\`\`\`
+Row 14:  P P P P P P P P P P P
+Row 13:  P G P G P G P G P G P
+Row 12:  P G P G P G P G P G P
+Row 11:  P G G G G G G G G G P
+Row 10:  P P P P P P P P P P P
+Row 9:   P C P C P C P C P P
+\`\`\`
+## Hindwing (make 2)
+Cream, sage green and purple. Worked flat in rows from the body edge out. Ch 1 and turn at the start of every row. Change color at the end of the row before (see Tricky parts).
+Row 1 (C): ch 5, sc in 2nd ch from hook and across (4)
+Row 2 (C): inc, sc 2, inc (6)
+Row 3 (G): sc across (6)
+Row 4 (G): inc, sc 4, inc (8)
+Row 5 (P): sc across (8)
+Row 6 (P): inc, sc 6, inc (10)
+Row 7-10 (P): sc across (10)
+Row 11 (P): dec, sc 6, dec (8)
+Row 12 (P): dec, sc 4, dec (6)
+Border (P): ch 1, then sc evenly all around. Work 2 sc in each of the 2 top corners so the end is round, and 3 sc in each base corner. Sl st into the first sc. Fasten off and leave a long tail. The hindwings are the same on both sides, so you don't need to mirror them.
+## Eyespot (make 4)
+Cream and rust.
+R1 (C): 6 sc in MR. Change to rust in the last stitch. (6)
+R2 (R): inc around (12)
+Sl st into the first stitch. Fasten off with a long rust tail.
+Sew one in the middle of each wing: on the forewings around Rows 4–7, near the straight top edge, and on the hindwings around Rows 7–9.
+## Body
+Purple, cream and sage green. Worked in a spiral from the head down. Change color in the last stitch of the round before. Keep the color jogs on the underside of the body.
+Head, in purple.
+R1: 6 sc in MR (6)
+R2: inc x6 (12)
+R3: [sc, inc] x6 (18)
+R4-6: sc around (18)
+R7: [sc, dec] x6 (12)
+Stuff the head firmly.
+Collar and thorax, in cream.
+R8 (C): sc around (12)
+R9 (C): [sc 3, inc] x3 (15)
+Striped tail.
+R10 (P): sc around (15)
+R11 (G): sc around (15)
+R12 (G): sc around (15)
+R13 (C): sc around (15)
+R14 (P): [sc 3, dec] x3 (12)
+R15 (G): sc around (12)
+R16 (C): sc around (12)
+Stuff the body. Keep it a little lighter than the head so the wings can lie flat against it.
+R17 (P): [sc 2, dec] x3 (9)
+R18 (P): sc around (9)
+R19 (P): [sc, dec] x3 (6)
+Close the hole and hide the tail.
+Head detail (optional, like the photo): with green, make 3–4 long straight stitches over the top of the head in a fan. Add 2 rust stitches crossing them in a V.
+## Antennae (make 2)
+Tan. A slip-stitch cord is firm, so it holds its shape.
+Row 1: ch 16. Sl st into the back bump of the 2nd ch from the hook and into each ch across (15)
+Fasten off and leave a tail at one end.
+Push 2 wooden beads onto each cord, close to the base. If the hole is tight, thread the tail through a needle, pass the needle through the bead, then pull the cord after it. A tiny dot of glue keeps the beads in place.
+Sew the antennae to the top front of the head about 3 stitches apart, pointing out in a V.`,
+    assembly: [
+      'Lay the moth out flat before sewing. Order: forewings, hindwings, eyespots, body, antennae, sew together, then the hardware.',
+      'Forewings: sew the base (Row 1 edge) of each forewing to the sides of the collar and thorax (body R8–R11). The straight top edge goes toward the head. Tilt the wings slightly up and out.',
+      'Hindwings: tuck each hindwing under its forewing. Sew the cream base to the body sides at R11–R15, tilted down and out. The forewing should overlap the top of the hindwing a little.',
+      'Optional: dab a little fabric stiffener or spray starch on the wings. Pin them flat and let them dry so they stay crisp.',
+      'With purple, sew a small loop of 6 ch to the back of the thorax (around R8–R9, under the forewings). Or sew a jump ring there directly.',
+      'Open a jump ring with pliers by twisting it sideways, not pulling it apart. Hook it through the loop and the end link of the chain, then close it.',
+      'Use the second jump ring to join the other end of the chain to the lobster clasp and key ring.',
+    ],
+    tricky: [
+      { q: 'Tapestry crochet (Forewing Rows 9–13)', a: 'Hold the color you\'re not using along the top of the row and crochet over it, so it hides inside the stitches. To change color, start the last sc of the old color. Pull up a loop, then finish the stitch (yarn over, pull through 2) with the new color. Keep the carried yarn loose so the wing doesn\'t pucker. Cut the cream after Row 9 and the green after Row 13.' },
+      { q: 'Keeping the fringe stripes lined up (Rows 12–13)', a: 'Row 12 has an odd number of stitches and starts and ends with purple, so it reads the same from both ends. When you turn and work Row 13, each green stitch lands right on top of a green one. If your stripes look zigzagged, count Row 12 again. It should be 11 stitches.' },
+      { q: 'Which edge gets the increase (Forewing)', a: 'All increases are on one side: at the start of even rows and the end of odd rows. Put a stitch marker on that edge after Row 2 so you always know which side is the slanted one.' },
+      { q: 'Wings curling', a: 'Fine cotton in sc curls a bit. Even out the border, then pin each wing flat, mist it with water or starch and let it dry fully before sewing.' },
+      { q: 'Color changes in the round (Body)', a: 'You\'ll see a small step where each new color starts. Line them up and turn that line to the underside, where the wings cover it.' },
+      { q: 'Tiny eyespots', a: 'Pull the magic ring very tight before you start R2. Sew with the rust tail, going through the outer loops only so the stitches don\'t show.' },
+    ],
+  },
+  {
     id: 'crossover-wrap-vest',
     name: 'Crossover Wrap Vest',
     kind: 'clothing',
