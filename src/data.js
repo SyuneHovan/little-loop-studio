@@ -71,6 +71,11 @@ const SAMPLE_TOYS = [
     ],
     tags: ['christmas', 'tree', 'ornament', 'garland', 'bell', 'beads', '3d', 'mini'],
     blurb: 'A tiny 3D cone tree with four tiers of scallops, gold beads and a jingle bell on top. Make a few in beige, cream and dark red and string them into a garland.',
+    photos: [
+      { src: '@img/mini-garland-cone-tree-1.jpg', alt: 'Beige crocheted mini cone tree with four scallop tiers, gold beads and a jingle bell, hanging on a garland', caption: 'Photo by Tatjana Lapina, used with permission' },
+      { src: '@img/mini-garland-cone-tree-2.jpg', alt: 'A garland of mini cone trees in beige, cream and dark red with jingle bells, and hands crocheting a red tree', caption: 'Photo by Tatjana Lapina, used with permission' },
+      { src: '@img/mini-garland-cone-tree-3.jpg', alt: 'Crochet chart of the cone tree showing the four tiers of scallops and the trunk', caption: 'Photo by Tatjana Lapina, used with permission' },
+    ],
     art: { kind: 'cone', body: '#C9AD80', gold: '#D4A93A', loop: '#B89B6E' },
     photoViews: [0, 2],
     abbr: [
@@ -165,6 +170,10 @@ Fold it in half and sew both ends firmly to the tip.`,
     colors: [{ name: 'Green', hex: '#4F7A55' }, { name: 'White', hex: '#F7F5F0' }, { name: 'Gold', hex: '#D4A93A' }],
     tags: ['christmas', 'tree', 'ornament', 'winter', 'snow', 'scallops', 'gift', 'holiday'],
     blurb: 'A puffy little Christmas tree to hang on your tree or gift: three tiers with snowy white scallops over green ones, white snow dots and tiny gold beads.',
+    photos: [
+      { src: '@img/snowy-christmas-tree-ornament-1.jpg', alt: 'Green crocheted Christmas tree ornament with white scallops on three tiers, white and gold dots and a white hanging loop, on a cream knit blanket', caption: "Photo used with the maker's permission" },
+      { src: '@img/snowy-christmas-tree-ornament-2.jpg', alt: 'Close-up of the white scallops over the green ones and the white and gold dots', caption: "Photo used with the maker's permission" },
+    ],
     art: { kind: 'tree', body: '#4F7A55', white: '#F7F5F0', gold: '#D4A93A' },
     photoViews: [0, 2],
     abbr: [
@@ -285,6 +294,10 @@ Even smaller: a 2-tier mini tree of about 6 cm.
     ],
     tags: ['moth', 'bag charm', 'keychain', 'tapestry crochet', 'wings', 'beads', 'gift'],
     blurb: 'A little purple moth to clip on your bag or keys, with colorwork forewings, striped hindwings, tiny eyespots, a striped body and beaded antennae.',
+    photos: [
+      { src: '@img/purple-moth-bag-charm-1.jpg', alt: 'Crocheted purple moth bag charm on a wooden bench, with sage green and cream wing stripes, rust eyespots, beaded antennae and a brass clasp', caption: "Photo used with the maker's permission" },
+      { src: '@img/purple-moth-bag-charm-2.jpg', alt: 'Close-up of the moth wings showing the green fringe stripes, cream dots and eyespots', caption: "Photo used with the maker's permission" },
+    ],
     art: { kind: 'moth', body: '#7F6A9E', green: '#8DA47A', cream: '#F1E9D8', rust: '#B5622E', tan: '#C9A27A' },
     photoViews: [0, 2],
     abbr: [

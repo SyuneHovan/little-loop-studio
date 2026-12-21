@@ -281,7 +281,7 @@
       </section>
       <section class="section" aria-labelledby="new-h">
         <div class="container">
-          <div class="section-head"><h2 id="new-h">Newest toys</h2><a href="#browse" class="btn-link">See all</a></div>
+          <div class="section-head"><h2 id="new-h">Newest patterns</h2><a href="#browse" class="btn-link">See all</a></div>
           <div class="grid wide">${newest.map(cardHTML).join('')}</div>
         </div>
       </section>`,
