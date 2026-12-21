@@ -130,6 +130,23 @@ const Art = (() => {
         ${eyes(166, 40)}${cheeks(190, 70)}
         ${a.leafHat ? `<path d="M200 90 q-4 -24 8 -34" stroke="#6B4A2E" stroke-width="6" fill="none" stroke-linecap="round"/>${leaf(214, 70, 60, '#5E8A5A')}` : ''}`;
     },
+    cone(a) {
+      const y = a.body, dk = shade(y, -24), gold = a.gold;
+      const tiers = [[96, 130, 30, 3], [126, 176, 46, 4], [168, 226, 62, 5], [216, 282, 80, 6]];
+      let out = `<path d="M200 92 C176 36 224 36 200 92" fill="none" stroke="${a.loop}" stroke-width="5" stroke-linecap="round"/>`;
+      out += knit(P('M184 280 h32 v36 q0 6 -6 6 h-20 q-6 0 -6 -6z'), shade(y, -10));
+      tiers.slice().reverse().forEach(([top, base, half, n]) => {
+        out += knit(P(`M200 ${top} L${200 + half} ${base} L${200 - half} ${base}Z`), y);
+        const step = (half * 2) / n, r = step / 2;
+        for (let i = 0; i < n; i++) {
+          const cx = 200 - half + step * (i + .5);
+          out += `<path d="M${cx - r} ${base - 2} A${r} ${r * 1.1} 0 0 0 ${cx + r} ${base - 2}Z" fill="${shade(y, 8)}" stroke="${dk}" stroke-width="1.5"/>`;
+          out += `<circle cx="${cx}" cy="${base + r * .7}" r="3.4" fill="${gold}" stroke="${shade(gold, -40)}" stroke-width=".8"/>`;
+        }
+      });
+      out += `<circle cx="200" cy="92" r="11" fill="${gold}" stroke="${shade(gold, -40)}" stroke-width="1.5"/><path d="M192 94 h16" stroke="${shade(gold, -50)}" stroke-width="2"/><circle cx="200" cy="99" r="2" fill="${shade(gold, -60)}"/>`;
+      return out;
+    },
     tree(a) {
       const g = a.body, w = a.white, gold = a.gold, dk = shade(g, -22);
       const scallops = (y, x0, x1, n) => {

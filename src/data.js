@@ -54,6 +54,102 @@ const ABBR = {
 
 const SAMPLE_TOYS = [
   {
+    id: 'mini-garland-cone-tree',
+    name: 'Mini Garland Cone Tree',
+    date: '2026-12-21',
+    types: [],
+    categories: ['seasonal', 'small'],
+    difficulty: 'easy',
+    sizeCm: 6,
+    size: 'about 6 cm tall without the bell',
+    hook: '3 mm',
+    yarn: 'Sport',
+    time: '1–2 hours',
+    gauge: '5 sc × 5 rounds = about 2 cm',
+    colors: [
+      { name: 'Beige', hex: '#D9C3A0' }, { name: 'Cream', hex: '#F3EBDD' }, { name: 'Dark red', hex: '#8E2A2E' }, { name: 'Gold', hex: '#D4A93A' },
+    ],
+    tags: ['christmas', 'tree', 'ornament', 'garland', 'bell', 'beads', '3d', 'mini'],
+    blurb: 'A tiny 3D cone tree with four tiers of scallops, gold beads and a jingle bell on top. Make a few in beige, cream and dark red and string them into a garland.',
+    art: { kind: 'cone', body: '#C9AD80', gold: '#D4A93A', loop: '#B89B6E' },
+    photoViews: [0, 2],
+    abbr: [
+      ['sc', 'single crochet'], ['hdc', 'half double crochet'], ['dc', 'double crochet'], ['inc', '2 sc in one stitch'],
+      ['dec', 'invisible decrease'], ['MR', 'magic ring'], ['sl st', 'slip stitch'], ['ch', 'chain'], ['BLO', 'back loop only'],
+      ['( )', 'stitch count at the end of the round'],
+    ],
+    materials: [
+      'Sport cotton in beige, cream or dark red, about 15 m for each tree',
+      'A little beige yarn for the loop',
+      '3 mm crochet hook',
+      '18 gold beads (3 mm)',
+      '1 gold jingle bell (8–10 mm)',
+      'A little stuffing',
+      'Tapestry needle, beading needle and sewing thread',
+      'Stitch marker',
+    ],
+    pattern: `## Cone and trunk
+Beige, cream or dark red. Work in a spiral. Do not join the rounds. Move the marker up every round. The outside is the pretty side.
+**Tier 1**
+R1: 6 sc in MR (6)
+R2: [sc 1, inc] x3 (9)
+R3: [sc 2, inc] x3 (12)
+**Tier 2**
+R4, BLO: sc around (12)
+R5: [sc 2, inc] x4 (16)
+R6: sc around (16)
+**Tier 3**
+R7, BLO: sc around (16)
+R8: [sc 3, inc] x4 (20)
+R9: sc around (20)
+**Tier 4**
+R10, BLO: sc around (20)
+R11: [sc 4, inc] x4 (24)
+R12: sc around (24)
+**Flat base**
+R13, BLO: [sc 2, dec] x6 (18)
+R14: [sc 1, dec] x6 (12)
+Stop here. Put the working loop on a marker. Make the scallops (next section), sew on the beads, then stuff.
+R15: [sc 1, dec] x4 (8)
+**Trunk (same color)**
+R16, BLO: sc around (8)
+R17-18: sc around (8)
+Add a little stuffing.
+R19: dec x4 (4)
+Fasten off, close the hole and hide the tail.
+## Scallops
+Same color as the tree. Hold the tree upside down, with the tip pointing at you. Work into the empty front loops on the outside. Use a new piece of yarn for each line.
+Join with a sl st in any empty loop.
+[Skip 1, (hdc, 3 dc, hdc) all in next loop, skip 1, sl st in next loop]. Repeat around.
+The last sl st goes in the same loop as the first one. Fasten off and hide the ends inside.
+Each scallop uses 4 loops:
+- Tier 1, on R3: 12 loops, 3 scallops
+- Tier 2, on R6: 16 loops, 4 scallops
+- Tier 3, on R9: 20 loops, 5 scallops
+- Tier 4, on R12: 24 loops, 6 scallops
+## Hanging loop
+Beige.
+Row 1: ch 30 (about 12 cm) (30)
+Fold it in half and sew both ends firmly to the tip.`,
+    assembly: [
+      'Order: cone, base, scallops, beads, stuff, trunk, then the bell and loop.',
+      'Beads: sew 1 gold bead near the edge of each scallop (18 in total).',
+      'Hanging loop: fold it in half and sew both ends firmly to the tip.',
+      'Sew the bell to the tip, in front of the loop.',
+      'For a garland, make several trees in beige, cream and dark red and hang them from a crocheted chain or cord.',
+    ],
+    tricky: [
+      { q: 'Size check', a: '5 sc and 5 rounds should measure about 2 cm.' },
+      { q: 'The first rounds are tiny', a: 'Crochet R1–R3 slowly. Turn the pretty side out after R3 with the end of the hook.' },
+      { q: 'Finding the empty loops', a: 'They look like a line of small bars around the cone. Every BLO round leaves one line. Ignore the lines above the trunk. Only 4 lines get scallops.' },
+      { q: 'Scallops pointing up', a: 'The tree was held the wrong way. The tip must point at you.' },
+      { q: 'The last scallop does not fit', a: 'Count the loops in that line. The number must be the one in the list (12, 16, 20 or 24). If you are 1 loop off, skip 1 more or 1 less where it won\'t show.' },
+      { q: 'The base is not flat', a: 'Stuff less in the bottom and press it flat with your fingers.' },
+      { q: 'Standing on a table', a: 'The trunk is narrow, so these trees are made to hang. To make one stand, skip the trunk: after the (12) round, stuff, dec x6 (6), and close the hole.' },
+      { q: 'Safety', a: 'Beads and bells can come off. Keep the trees away from babies, small children and pets.' },
+    ],
+  },
+  {
     id: 'snowy-christmas-tree-ornament',
     name: 'Snowy Christmas Tree Ornament',
     date: '2026-12-21',
