@@ -54,6 +54,124 @@ const ABBR = {
 
 const SAMPLE_TOYS = [
   {
+    id: 'snowy-christmas-tree-ornament',
+    name: 'Snowy Christmas Tree Ornament',
+    date: '2026-12-21',
+    types: [],
+    categories: ['seasonal', 'small'],
+    difficulty: 'medium',
+    sizeCm: 8,
+    size: 'about 8 cm tall, 7.5 cm wide (without the loop)',
+    hook: '3 mm',
+    yarn: 'Sport',
+    time: '2–3 hours',
+    gauge: '5 sc × 5 rows = about 2 cm',
+    colors: [{ name: 'Green', hex: '#4F7A55' }, { name: 'White', hex: '#F7F5F0' }, { name: 'Gold', hex: '#D4A93A' }],
+    tags: ['christmas', 'tree', 'ornament', 'winter', 'snow', 'scallops', 'gift', 'holiday'],
+    blurb: 'A puffy little Christmas tree to hang on your tree or gift: three tiers with snowy white scallops over green ones, white snow dots and tiny gold beads.',
+    art: { kind: 'tree', body: '#4F7A55', white: '#F7F5F0', gold: '#D4A93A' },
+    photoViews: [0, 2],
+    abbr: [
+      ['sc', 'single crochet'], ['hdc', 'half double crochet'], ['inc', '2 sc in one stitch'], ['dec', 'sc 2 together'],
+      ['sl st', 'slip stitch'], ['ch', 'chain'], ['BLO', 'back loop only'], ['FLO', 'front loop only'],
+      ['RS', 'right side (the pretty side)'], ['WS', 'wrong side'], ['G', 'green'], ['W', 'white'], ['( )', 'stitch count at the end of the row'],
+    ],
+    materials: [
+      'Sport cotton in green (G), about 20 m',
+      'Sport cotton in white (W), about 8 m',
+      '3 mm crochet hook',
+      'A little stuffing',
+      'Tapestry needle',
+      'White embroidery thread',
+      'About 20 small gold seed beads (or gold thread)',
+      'Beading needle',
+    ],
+    pattern: `## Panel (make 2)
+Green. Worked flat from the tip down. Ch 1 and turn at the start of every row (it does not count as a stitch).
+Odd rows are RS. Even rows are WS. Put a marker on the RS of Row 1.
+Work through both loops unless the row says BLO or FLO.
+**Tier 1**
+Row 1 (RS): ch 2, 3 sc in 2nd ch from hook (3)
+Row 2: inc, sc 1, inc (5)
+Row 3: inc, sc 3, inc (7)
+Row 4: inc, sc 5, inc (9)
+Row 5: sc across (9)
+Row 6, FLO: sc across (9)
+**Tier 2**
+Row 7, BLO: dec, sc 5, dec (7)
+Row 8: inc, sc 5, inc (9)
+Row 9: inc, sc 7, inc (11)
+Row 10: inc, sc 9, inc (13)
+Row 11, BLO: sc across (13)
+**Tier 3**
+Row 12, FLO: dec, sc 9, dec (11)
+Row 13: inc, sc 9, inc (13)
+Row 14: inc, sc 11, inc (15)
+Row 15: inc, sc 13, inc (17)
+Row 16, FLO: sc across (17)
+Fasten off.
+**Trunk**
+Row 17 (RS), BLO: skip 6 stitches, join green in the next stitch, sc 5. Leave the last 6 stitches empty. (5)
+Row 18: sc across (5)
+Row 19: sc across (5)
+Fasten off.
+You now have empty loops on the RS in 6 lines: on top of Rows 5, 6, 10, 11, 15 and 16.
+## Scallops (on both panels)
+Green and white. RS facing you. Hold the panel upside down, with the tip pointing at you, so the scallops will hang down when the tree is upright.
+Work only into the empty loops. Use a new piece of yarn for each line.
+**Green scallops: do these first, on Rows 6, 11 and 16**
+Join green with a sl st in the first loop.
+[Skip 1, 5 hdc in next loop, skip 1, sl st in next loop]. Repeat to the end. Fasten off.
+- Row 6 (9 loops): 2 scallops
+- Row 11 (13 loops): 3 scallops
+- Row 16 (17 loops): 4 scallops
+**White scallops: do these second, on Rows 5, 10 and 15**
+Join white with a sl st in the first loop.
+[Skip 1, (sc, 3 hdc, sc) all in next loop, skip 1, sl st in next loop]. Repeat to the end. Fasten off.
+- Row 5: 2 scallops
+- Row 10: 3 scallops
+- Row 15: 4 scallops
+The white scallops lie on top of the green ones, and a thin green edge shows below. Hide the ends on the WS.
+## Dots (on both panels, before joining)
+White embroidery thread and gold beads. Mix them freely, not in straight lines.
+- White: French knots with embroidery thread
+- Gold: seed beads, or French knots in gold thread
+How many on each side, per panel.
+- Tier 1: 3 white, 3 gold
+- Tier 2: 4 white, 3 gold
+- Tier 3: 4 white, 4 gold
+## Hanging loop
+White.
+Row 1: ch 30 (about 12 cm). Fasten off with long tails. (30)
+Fold it in half. Sew both ends firmly to the tip and hide the tails inside the tree.
+## Mini tree variation (optional)
+Even smaller: a 2-tier mini tree of about 6 cm.
+1. Work Rows 1–11 of the panel. Fasten off.
+2. Trunk Row 12 (WS), FLO: skip 5 stitches, join, sc 3. Leave the last 5 empty. (3)
+3. Trunk Row 13: sc across (3). Fasten off.
+4. Work green scallops on Rows 6 and 11, and white scallops on Rows 5 and 10.
+5. Join as in the assembly, with 11 sc on each long side, 5 on each bottom edge, 2 on each trunk side and (inc, sc 1, inc) on the trunk bottom.`,
+    assembly: [
+      'Order: panels, green scallops, white scallops, dots, join and stuff, then the hanging loop.',
+      'Put the panels together with the WS inside and the scallops outside. Match the rows and pin.',
+      'Join green at the bottom right corner of Tier 3. Fold the scallops out of the way and work through both panels: right side, 1 sc in each row up to the tip (16); tip, 3 sc in the same place; left side, 1 sc in each row down (16), then 1 more sc in the corner; bottom left, sc 6 using only the inside loops of Row 16 on both panels; trunk side, sc 3; trunk bottom, inc, sc 3, inc (7); other trunk side, sc 3.',
+      'Stop and stuff. Fill the trunk first, then the tree. Use only a little, so it stays flat and puffy.',
+      'Bottom right: sc 6 in the inside loops, 1 more sc in the corner. Sl st into the first sc. You have about 62 stitches in total. A few more or less is fine.',
+      'Fasten off and hide the end inside.',
+      'Make the hanging loop and sew both ends firmly to the tip.',
+    ],
+    tricky: [
+      { q: 'Size check', a: '5 sc and 5 rows should measure about 2 cm. If yours are bigger, the tree will be bigger. DK yarn gives a tree of about 9–10 cm.' },
+      { q: 'When to use BLO and FLO', a: 'The empty loop must always stay on the RS, because the scallops go there. On an RS row, work BLO. On a WS row, work FLO. "Front loop" means the loop closest to you as you work.' },
+      { q: 'Finding the empty loops', a: 'They look like a line of small bars across the RS. If they are hard to see, run a thin contrasting thread through each line before you start the scallops.' },
+      { q: 'Scallops pointing up', a: 'The panel was held the wrong way. Turn it so the tip points at you, then work the scallops away from you.' },
+      { q: 'Scallops curling', a: 'Mist them with water, press them flat with your fingers and let them dry. Work the 5 stitches loosely.' },
+      { q: 'Bottom edge (Row 16)', a: 'Each stitch here has two jobs. The outside loop holds the green scallop, and the inside loop is for joining. Always make the scallops first.' },
+      { q: 'French knots pulling through', a: 'Come up in one hole and go down in the next one, not the same hole. Wrap the thread 2 times around the needle.' },
+      { q: 'Stuffing showing through', a: 'Your stitches are too loose for the yarn. Crochet tighter, or use green stuffing or scraps of green yarn inside.' },
+    ],
+  },
+  {
     id: 'purple-moth-bag-charm',
     name: 'Purple Moth Bag Charm',
     date: '2026-11-22',

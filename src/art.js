@@ -130,6 +130,29 @@ const Art = (() => {
         ${eyes(166, 40)}${cheeks(190, 70)}
         ${a.leafHat ? `<path d="M200 90 q-4 -24 8 -34" stroke="#6B4A2E" stroke-width="6" fill="none" stroke-linecap="round"/>${leaf(214, 70, 60, '#5E8A5A')}` : ''}`;
     },
+    tree(a) {
+      const g = a.body, w = a.white, gold = a.gold, dk = shade(g, -22);
+      const scallops = (y, x0, x1, n) => {
+        const step = (x1 - x0) / n, r = step / 2;
+        let gr = '', wh = '';
+        for (let i = 0; i < n; i++) {
+          const cx = x0 + step * (i + .5);
+          gr += `<path d="M${cx - r} ${y} A${r} ${r * 1.15} 0 0 0 ${cx + r} ${y}Z" fill="${shade(g, 8)}" stroke="${dk}" stroke-width="1.5"/>`;
+          wh += `<path d="M${cx - r * .78} ${y - 2} A${r * .78} ${r * .8} 0 0 0 ${cx + r * .78} ${y - 2}Z" fill="${w}"/>`;
+        }
+        return gr + wh;
+      };
+      const tier = (top, base, half) => knit(P(`M200 ${top} L${200 + half} ${base} L${200 - half} ${base}Z`), g);
+      const dot = (x, y, gld) => gld ? `<circle cx="${x}" cy="${y}" r="4.5" fill="${gold}" stroke="${shade(gold, -40)}" stroke-width="1"/>` : `<circle cx="${x}" cy="${y}" r="4" fill="${w}"/>`;
+      const dots = [[196, 104, 1], [190, 126, 0], [208, 128, 1], [182, 172, 0], [214, 164, 1], [200, 186, 0], [170, 196, 1], [228, 196, 0], [160, 250, 1], [186, 236, 0], [210, 250, 1], [234, 236, 0], [176, 274, 0], [222, 280, 1], [252, 270, 0], [146, 276, 1]];
+      return `
+        <path d="M200 84 C178 40 222 40 200 84" fill="none" stroke="${w}" stroke-width="5" stroke-linecap="round"/>
+        ${knit(P('M184 300 h32 v34 q0 6 -6 6 h-20 q-6 0 -6 -6z'), dk)}
+        ${tier(212, 300, 100)}${scallops(300, 100, 300, 4)}
+        ${tier(150, 226, 76)}${scallops(226, 124, 276, 3)}
+        ${tier(80, 160, 52)}${scallops(160, 148, 252, 2)}
+        ${dots.map(d => dot(d[0], d[1], d[2])).join('')}`;
+    },
     moth(a) {
       const p = a.body, g = a.green, c = a.cream, r = a.rust, t = a.tan;
       const wing = (sx) => {
