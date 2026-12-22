@@ -54,8 +54,107 @@ const ABBR = {
 
 const SAMPLE_TOYS = [
   {
+    id: 'spiral-ruffle-tree',
+    name: 'Spiral Ruffle Tree',
+    date: '2026-12-22',
+    variantOf: 'mini-garland-cone-tree',
+    variantNote: 'One long scalloped strip wrapped around a plain cone in a spiral.',
+    types: [],
+    categories: ['seasonal', 'small'],
+    difficulty: 'easy',
+    sizeCm: 6,
+    size: 'about 6 cm tall without the loop',
+    hook: '3 mm',
+    yarn: 'Sport',
+    time: '1–2 hours',
+    colors: [{ name: 'Green', hex: '#4F7A55' }, { name: 'Brown', hex: '#7E4E2C' }, { name: 'Beige', hex: '#D9C3A0' }],
+    tags: ['christmas', 'tree', 'ornament', 'ruffle', 'spiral', 'scallops', 'mini', 'easy'],
+    blurb: 'Another way to make a mini scalloped tree: crochet a plain cone and one long ruffled strip, then wrap the strip around the cone in a spiral and sew it on.',
+    art: { kind: 'spiral', body: '#4F7A55', trunk: '#7E4E2C', loop: '#D9C3A0', star: '#D4A93A' },
+    photoViews: [0, 2],
+    abbr: [
+      ['sc', 'single crochet'], ['dc', 'double crochet'], ['inc', '2 sc in one stitch'], ['dec', 'invisible decrease'],
+      ['MR', 'magic ring'], ['sl st', 'slip stitch'], ['ch', 'chain'], ['BLO', 'back loop only'],
+      ['( )', 'stitch count at the end of the row or round'],
+    ],
+    materials: [
+      'Sport cotton in green, about 18 m',
+      'Sport cotton in brown, about 2 m (optional trunk)',
+      'A little beige yarn for the loop',
+      '3 mm crochet hook',
+      'A little stuffing',
+      'Tapestry needle',
+      'Pins or clips',
+      'Stitch marker',
+      'Optional: beads, a small star or bell',
+    ],
+    pattern: `## Cone
+Green. Work in a spiral. Do not join the rounds. Move the marker up every round.
+R1: 6 sc in MR (6)
+R2: sc around (6)
+R3: [sc 1, inc] x3 (9)
+R4: sc around (9)
+R5: [sc 2, inc] x3 (12)
+R6: sc around (12)
+R7: [sc 3, inc] x3 (15)
+R8: sc around (15)
+R9: [sc 4, inc] x3 (18)
+R10: sc around (18)
+R11: [sc 5, inc] x3 (21)
+R12: sc around (21)
+R13: [sc 6, inc] x3 (24)
+R14: sc around (24)
+**Base**
+R15, BLO: [sc 2, dec] x6 (18)
+R16: [sc 1, dec] x6 (12)
+Stuff firmly so the cone keeps its shape.
+R17: dec x6 (6)
+Close the hole and hide the tail.
+## Ruffle strip
+Green.
+Row 1: ch 62. Sc in 2nd ch from hook and in each ch across (61)
+Row 2: ch 1 and turn. Sc in the first stitch. [Skip 1, 5 dc in next, skip 1, sc in next] x15. You now have 15 scallops.
+Fasten off. Leave a long tail, about 60 cm, for sewing.
+Too short or too long? The strip needs 4 stitches for each scallop, plus 1. For 1 more scallop, chain 4 more.
+## Trunk (optional)
+Brown.
+R1: 6 sc in MR (6)
+R2-3: sc around (6)
+Fasten off, leave a tail. Sew the open end to the middle of the base.
+## Hanging loop
+Beige.
+Row 1: ch 15 (15)
+Fold it in half and sew both ends to the tip.
+## Straight tiers version (optional)
+The spiral gives slanted tiers. If you want straight tiers instead, make 4 short strips instead of one long one. Join each one into a ring and sew it on straight, starting at the bottom.
+Number of scallops in each ring, from top to bottom:
+- Tier 1: 3 scallops (ch 14, 13 sc)
+- Tier 2: 4 scallops (ch 18, 17 sc)
+- Tier 3: 5 scallops (ch 22, 21 sc)
+- Tier 4: 6 scallops (ch 26, 25 sc)
+Sew the ends of each strip together so it becomes a ring.`,
+    assembly: [
+      'Order: cone, strip, wrap and sew, trunk, then the loop and decorations.',
+      'Hold the cone with the tip up. Scallops point down.',
+      'Start at the bottom. Pin the straight edge (Row 1) of the strip\'s start onto R14 of the cone.',
+      'Wrap the strip around the cone and climb slowly. Each full turn should be about 3 rounds higher than the one below.',
+      'Pin all the way to the top before you sew. The scallops of each turn should cover the sewn edge of the turn below.',
+      'At the top, tuck the end of the strip under itself so it is hidden, close to R2.',
+      'With the long tail, sew through Row 1 of the strip into the cone. Use small stitches, and sew only through the straight edge so the scallops stay free. You\'ll get about 4 turns: if the strip ends too early, the turns are too close together; if there\'s strip left over, wrap closer or cut off scallops and fasten off.',
+      'Sew on the trunk and the hanging loop. Add beads on the scallops, and a star or bell on the top, if you like.',
+    ],
+    tricky: [
+      { q: 'The strip twists', a: 'Chains often twist. Before Row 1, lay the chain flat and make sure the bumps all face the same way.' },
+      { q: 'The strip ruffles too much', a: '5 dc is very full on a small tree. For smaller, flatter scallops, use (hdc, 3 dc, hdc) instead.' },
+      { q: 'The cone shows between the turns', a: 'The turns are too far apart. Take out the pins and wrap closer.' },
+      { q: 'The top is messy', a: 'Stop wrapping at R3–R4. The top 2 rounds are tiny, and the loop and star will cover them.' },
+      { q: 'Safety', a: 'Beads, bells and stars can come off. Keep the tree away from babies, small children and pets.' },
+    ],
+  },
+  {
     id: 'mini-garland-cone-tree',
     name: 'Mini Garland Cone Tree',
+    variantNote: 'Scallops crocheted straight onto the cone, tier by tier, with gold beads and a bell.',
     date: '2026-12-21',
     types: [],
     categories: ['seasonal', 'small'],

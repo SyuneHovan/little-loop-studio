@@ -574,7 +574,9 @@
     const unitWord = allRounds.filter(r => r.label.startsWith('Row')).length > allRounds.length / 2 ? 'rows' : 'rounds';
     const total = roundsOf(t.parts).length;
     const abbr = abbreviationsFor(t);
-    const rel = related(t);
+    // other versions of the same item (linked with variantOf, either direction)
+    const versions = TOYS.filter(o => o.id !== t.id && (o.variantOf === t.id || t.variantOf === o.id || (t.variantOf && o.variantOf === t.variantOf)));
+    const rel = related(t).filter(o => !versions.includes(o));
     const fact = (label, value, full = false) => `<div class="${full ? 'full' : ''}"><dt>${label}</dt><dd>${value}</dd></div>`;
     const sizePref = store.get('ll-textsize', 1);
     const catNames = t.categories.map(c => (CATEGORIES.find(x => x.id === c) || { name: c }).name).join(' · ');
@@ -598,6 +600,7 @@
           <p class="lede">${esc(t.blurb)}</p>
           ${t.credit ? `<p class="credit">${esc(t.credit)}${t.creditUrl ? ` <a href="${esc(t.creditUrl)}" rel="noopener">See the original design</a>` : ''}</p>` : ''}
           ${t.untested ? `<p class="notice">${I.note}<span>${esc(t.untested)}</span></p>` : ''}
+          ${versions.length ? `<div class="versions"><p class="versions-h">Another way to make this</p>${versions.map(o => `<a class="version" href="#toy-${esc(o.id)}"><img src="${o.pics[0].src}" alt="" loading="lazy"><span><strong>${esc(o.name)}</strong>${o.variantNote ? `<small>${esc(o.variantNote)}</small>` : ''}</span>${I.right}</a>`).join('')}</div>` : ''}
           <div class="toy-actions">
             <a class="btn btn-primary" href="#" data-jump="pattern-start">Start the pattern</a>
             ${heartBtn(t, true)}

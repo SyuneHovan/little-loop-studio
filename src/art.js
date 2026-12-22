@@ -130,6 +130,23 @@ const Art = (() => {
         ${eyes(166, 40)}${cheeks(190, 70)}
         ${a.leafHat ? `<path d="M200 90 q-4 -24 8 -34" stroke="#6B4A2E" stroke-width="6" fill="none" stroke-linecap="round"/>${leaf(214, 70, 60, '#5E8A5A')}` : ''}`;
     },
+    spiral(a) {
+      const g = a.body, dk = shade(g, -24), lt = shade(g, 10);
+      let out = `<defs><clipPath id="cc"><path d="M200 84 L292 304 L108 304Z"/></clipPath></defs>
+        <path d="M200 96 C182 54 218 54 200 96" fill="none" stroke="${a.loop}" stroke-width="5" stroke-linecap="round"/>
+        ${knit(P('M186 292 h28 v30 q0 6 -6 6 h-16 q-6 0 -6 -6z'), a.trunk)}
+        ${knit(P('M200 92 L282 296 L118 296Z'), g)}<g clip-path="url(#cc)">`;
+      for (let k = 0; k < 5; k++) {
+        const yL = 312 - k * 50, yR = yL - 34;
+        out += `<path d="M90 ${yL - 6} L310 ${yR - 6}" stroke="${dk}" stroke-width="4"/>`;
+        for (let i = 0; i < 9; i++) {
+          const x = 102 + i * 24, y = yL + (yR - yL) * ((x - 90) / 220);
+          out += `<path d="M${x - 12} ${y - 4} a12 13 0 0 0 24 0z" fill="${lt}" stroke="${dk}" stroke-width="1.5"/>`;
+        }
+      }
+      out += `</g><path d="M193 92 l7 -14 7 14 -15 -9 h16z" fill="${a.star}"/>`;
+      return out;
+    },
     cone(a) {
       const y = a.body, dk = shade(y, -24), gold = a.gold;
       const tiers = [[96, 130, 30, 3], [126, 176, 46, 4], [168, 226, 62, 5], [216, 282, 80, 6]];
