@@ -54,101 +54,99 @@ const ABBR = {
 
 const SAMPLE_TOYS = [
   {
-    id: 'spiral-ruffle-tree',
-    name: 'Spiral Ruffle Tree',
+    id: 'flat-layered-tree',
+    name: 'Flat Layered Tree',
     date: '2026-12-22',
     variantOf: 'mini-garland-cone-tree',
-    variantNote: 'One long scalloped strip wrapped around a plain cone in a spiral.',
+    variantNote: 'Flat, worked in rows from the top down, with the scallops crocheted as you go.',
     types: [],
     categories: ['seasonal', 'small'],
-    difficulty: 'easy',
-    sizeCm: 6,
-    size: 'about 6 cm tall without the loop',
+    difficulty: 'medium',
+    sizeCm: 8,
+    size: 'about 8 cm tall, 8 cm wide (without the loop)',
     hook: '3 mm',
     yarn: 'Sport',
-    time: '1–2 hours',
-    colors: [{ name: 'Green', hex: '#4F7A55' }, { name: 'Brown', hex: '#7E4E2C' }, { name: 'Beige', hex: '#D9C3A0' }],
-    tags: ['christmas', 'tree', 'ornament', 'ruffle', 'spiral', 'scallops', 'mini', 'easy'],
-    blurb: 'Another way to make a mini scalloped tree: crochet a plain cone and one long ruffled strip, then wrap the strip around the cone in a spiral and sew it on.',
-    art: { kind: 'spiral', body: '#4F7A55', trunk: '#7E4E2C', loop: '#D9C3A0', star: '#D4A93A' },
-    photoViews: [0, 2],
+    time: '2–3 hours',
+    colors: [{ name: 'Green', hex: '#8DA47A' }, { name: 'Brown', hex: '#7E4E2C' }],
+    tags: ['christmas', 'tree', 'ornament', 'scallops', 'flat', 'layered', 'no sew'],
+    blurb: 'A flat tree worked in rows from the top down. The scallop tiers are crocheted as you go, so there is nothing to sew on later.',
+    photos: [
+      { src: '@img/flat-layered-tree-1.jpg', alt: 'Hands crocheting a sage green tree panel, with two tiers of scallops hanging over the rows below', caption: 'Photo by luvdolly, used with permission' },
+    ],
     abbr: [
-      ['sc', 'single crochet'], ['dc', 'double crochet'], ['inc', '2 sc in one stitch'], ['dec', 'invisible decrease'],
-      ['MR', 'magic ring'], ['sl st', 'slip stitch'], ['ch', 'chain'], ['BLO', 'back loop only'],
-      ['( )', 'stitch count at the end of the row or round'],
+      ['sc', 'single crochet'], ['hdc', 'half double crochet'], ['dc', 'double crochet'], ['inc', '2 hdc in one stitch'],
+      ['sl st', 'slip stitch'], ['ch', 'chain'], ['RS', 'right side (pretty side)'], ['WS', 'wrong side'], ['FLO', 'front loop only'],
+      ['( )', 'stitch count at the end of the row'],
     ],
     materials: [
-      'Sport cotton in green, about 18 m',
-      'Sport cotton in brown, about 2 m (optional trunk)',
-      'A little beige yarn for the loop',
+      'Sport cotton in green, about 25 m (for 2 panels)',
+      'Sport cotton in brown, about 3 m',
       '3 mm crochet hook',
       'A little stuffing',
       'Tapestry needle',
-      'Pins or clips',
       'Stitch marker',
-      'Optional: beads, a small star or bell',
+      'Optional: pearl beads and a small star',
     ],
-    pattern: `## Cone
-Green. Work in a spiral. Do not join the rounds. Move the marker up every round.
-R1: 6 sc in MR (6)
-R2: sc around (6)
-R3: [sc 1, inc] x3 (9)
-R4: sc around (9)
-R5: [sc 2, inc] x3 (12)
-R6: sc around (12)
-R7: [sc 3, inc] x3 (15)
-R8: sc around (15)
-R9: [sc 4, inc] x3 (18)
-R10: sc around (18)
-R11: [sc 5, inc] x3 (21)
-R12: sc around (21)
-R13: [sc 6, inc] x3 (24)
-R14: sc around (24)
-**Base**
-R15, BLO: [sc 2, dec] x6 (18)
-R16: [sc 1, dec] x6 (12)
-Stuff firmly so the cone keeps its shape.
-R17: dec x6 (6)
-Close the hole and hide the tail.
-## Ruffle strip
-Green.
-Row 1: ch 62. Sc in 2nd ch from hook and in each ch across (61)
-Row 2: ch 1 and turn. Sc in the first stitch. [Skip 1, 5 dc in next, skip 1, sc in next] x15. You now have 15 scallops.
-Fasten off. Leave a long tail, about 60 cm, for sewing.
-Too short or too long? The strip needs 4 stitches for each scallop, plus 1. For 1 more scallop, chain 4 more.
-## Trunk (optional)
-Brown.
-R1: 6 sc in MR (6)
-R2-3: sc around (6)
-Fasten off, leave a tail. Sew the open end to the middle of the base.
+    pattern: `## Front panel
+Green. Ch 1 and turn at the start of every row. It does not count as a stitch.
+Odd rows are RS, and even rows are WS. Put a marker on the RS of Row 1.
+**How the trick works**
+1. Work a few rows of hdc.
+2. Make the scallops in the front loops only, on the RS. They hang down.
+3. Turn. Keep going in the loops that are left over, behind the scallops.
+4. The new rows grow downward under the scallops, so the scallops cover the top of the next tier. You never cut the yarn between tiers.
+**Tier 1**
+Row 1 (RS): ch 2, 3 sc in 2nd ch from hook (3)
+Row 2: inc, hdc 1, inc (5)
+Row 3: inc, hdc 3, inc (7)
+Row 4: inc, hdc 5, inc (9)
+Row 5 (RS, scallops), FLO: sc 1, [skip 1, 5 dc in next, skip 1, sc in next] x2. You now have 2 scallops.
+**Tier 2**
+Row 6 (WS): work into the leftover loops of Row 4, behind the scallops. Inc, hdc 7, inc (11)
+Row 7: inc, hdc 9, inc (13)
+Row 8: hdc across (13)
+Row 9 (RS, scallops), FLO: sc 1, [skip 1, 5 dc in next, skip 1, sc in next] x3. You now have 3 scallops.
+**Tier 3**
+Row 10 (WS): work into the leftover loops of Row 8. Inc, hdc 11, inc (15)
+Row 11: inc, hdc 13, inc (17)
+Row 12: hdc across (17)
+Row 13 (RS, scallops), FLO: sc 1, [skip 1, 5 dc in next, skip 1, sc in next] x4. You now have 4 scallops.
+**Tier 4**
+Row 14 (WS): work into the leftover loops of Row 12. Inc, hdc 15, inc (19)
+Row 15: inc, hdc 17, inc (21)
+Row 16: hdc across (21)
+Row 17 (RS, scallops), FLO: sc 1, [skip 1, 5 dc in next, skip 1, sc in next] x5. You now have 5 scallops.
+Fasten off.
+## Back panel
+Green, plain.
+Work the same rows as the front, but skip all the scallop rows (5, 9, 13 and 17). Work every row into both loops.
+That gives you Rows 1–4, 6–8, 10–12 and 14–16.
+Only want a flat ornament? Skip the back panel and the stuffing. Just make the front.
+## Trunk (make 2)
+Brown. Make one on each panel.
+Turn the panel to the WS. Use the leftover loops of Row 16 (on the back panel, use the top of Row 16).
+Row 1: skip 8 loops, join brown in the next one, sc 5. Leave the last 8 loops empty. (5)
+Row 2-3: sc across (5)
+Fasten off.
 ## Hanging loop
-Beige.
+Green or any color.
 Row 1: ch 15 (15)
-Fold it in half and sew both ends to the tip.
-## Straight tiers version (optional)
-The spiral gives slanted tiers. If you want straight tiers instead, make 4 short strips instead of one long one. Join each one into a ring and sew it on straight, starting at the bottom.
-Number of scallops in each ring, from top to bottom:
-- Tier 1: 3 scallops (ch 14, 13 sc)
-- Tier 2: 4 scallops (ch 18, 17 sc)
-- Tier 3: 5 scallops (ch 22, 21 sc)
-- Tier 4: 6 scallops (ch 26, 25 sc)
-Sew the ends of each strip together so it becomes a ring.`,
+Fold it in half and sew both ends to the tip.`,
     assembly: [
-      'Order: cone, strip, wrap and sew, trunk, then the loop and decorations.',
-      'Hold the cone with the tip up. Scallops point down.',
-      'Start at the bottom. Pin the straight edge (Row 1) of the strip\'s start onto R14 of the cone.',
-      'Wrap the strip around the cone and climb slowly. Each full turn should be about 3 rounds higher than the one below.',
-      'Pin all the way to the top before you sew. The scallops of each turn should cover the sewn edge of the turn below.',
-      'At the top, tuck the end of the strip under itself so it is hidden, close to R2.',
-      'With the long tail, sew through Row 1 of the strip into the cone. Use small stitches, and sew only through the straight edge so the scallops stay free. You\'ll get about 4 turns: if the strip ends too early, the turns are too close together; if there\'s strip left over, wrap closer or cut off scallops and fasten off.',
-      'Sew on the trunk and the hanging loop. Add beads on the scallops, and a star or bell on the top, if you like.',
+      'Put the panels together with the WS inside. Match the rows.',
+      'Join green at the bottom of one side. Fold the scallops out of the way so they stay free.',
+      'Sc through both panels up one side, put 3 sc at the tip, then go down the other side. Make about 1 sc for each sc row and 2 sc for each hdc row.',
+      'Join the trunk in the same way, with brown.',
+      'Before you close the last part, stuff very lightly. The tree should stay flat.',
+      'Sew the hanging loop to the tip. Sew or glue the star to the tip, and sew 1 pearl onto each scallop.',
     ],
     tricky: [
-      { q: 'The strip twists', a: 'Chains often twist. Before Row 1, lay the chain flat and make sure the bumps all face the same way.' },
-      { q: 'The strip ruffles too much', a: '5 dc is very full on a small tree. For smaller, flatter scallops, use (hdc, 3 dc, hdc) instead.' },
-      { q: 'The cone shows between the turns', a: 'The turns are too far apart. Take out the pins and wrap closer.' },
-      { q: 'The top is messy', a: 'Stop wrapping at R3–R4. The top 2 rounds are tiny, and the loop and star will cover them.' },
-      { q: 'Safety', a: 'Beads, bells and stars can come off. Keep the tree away from babies, small children and pets.' },
+      { q: 'Which loop is the front loop (scallop rows)?', a: 'The RS is facing you, so it\'s the loop closest to you.' },
+      { q: 'Finding the leftover loops (Rows 6, 10, 14)', a: 'After the scallop row, turn. Fold the scallops down, away from you. A line of single loops is left in the row underneath. Work into those, starting at the end where your hook is.' },
+      { q: 'The scallops don\'t fit', a: 'Count the row before the scallops. It must be 9, 13, 17 or 21. Each scallop uses 4 stitches, plus 1 at the start.' },
+      { q: 'Too wide?', a: 'Use 3 tiers. Stop after Row 13, then make the trunk on the leftover loops of Row 12 (skip 6, sc 5, skip 6).' },
+      { q: 'Taller tree like the photo?', a: 'Use dc instead of hdc in all the green rows. It will be about 11 cm tall.' },
+      { q: 'Safety', a: 'Beads and stars can come off. Keep the tree away from babies, small children and pets.' },
     ],
   },
   {
